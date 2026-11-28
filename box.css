@@ -28,6 +28,8 @@ h6 {
   background-position: center;
   background-repeat: no-repeat;
   min-height: 2.5in;
+  color: #ffd54f;
+  text-shadow: 1px 1px 3px black;
 }
 
 .card-front h2 {
@@ -39,3 +41,7 @@ h6 {
 }
 
 /* AI-generated code ends here */
+
+.card-back {
+  font-family: "Oswald", sans-serif;
+}

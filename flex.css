@@ -22,8 +22,18 @@ h6 {
 
 /* Your flexbox card styles go here! */
 .card-front {
+  margin-bottom: 0.15in
 }
 
+.card-front {
+  margin-bottom: 0.09in
+}
+.card-front {
+  font-family: "Strait"
+}
+.card-back {
+font-family: "Strait"
+}
 /* Honors: styles for each card size, for example:
 .square .card-front {
 }
