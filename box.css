@@ -23,14 +23,19 @@ h6 {
 /* AI-generated code starts here */
 /* Student prompt: "Landscape with the name at the top and contact details below." */
 .card-front {
-  padding: 0.25in;
+  background-image: url("./images/Designer (1).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 2.5in;
 }
 
 .card-front h2 {
   margin-bottom: 0.15in;
 }
 
-.card-front p + p {
+.card-front p+p {
   margin-top: 0.08in;
 }
+
 /* AI-generated code ends here */
