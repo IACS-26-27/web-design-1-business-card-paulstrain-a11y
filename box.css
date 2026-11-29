@@ -20,28 +20,11 @@ h6 {
 }
 */
 
-/* AI-generated code starts here */
-/* Student prompt: "Landscape with the name at the top and contact details below." */
-.card-front {
-  background-image: url("./images/Designer (1).png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  min-height: 2.5in;
-  color: #ffd54f;
-  text-shadow: 1px 1px 3px black;
-}
-
-.card-front h2 {
-  margin-bottom: 0.15in;
-}
-
-.card-front p+p {
-  margin-top: 0.08in;
-}
-
-/* AI-generated code ends here */
-
-.card-back {
-  font-family: "Oswald", sans-serif;
+/* Your box model card styles go here!
+ * Layout with margin, padding, border, width, and height only
+ * (no flexbox or grid). */
+.card h1 {
+  /* Demo style -- remove me and write your own */
+  color: red;
+  margin-left: 1.5in;
 }
