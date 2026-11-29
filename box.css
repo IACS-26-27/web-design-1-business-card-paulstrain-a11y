@@ -28,3 +28,17 @@ h6 {
   color: red;
   margin-left: 1.5in;
 }
+
+.card-front,
+
+.card-back {
+
+  padding: 20px;
+
+  text-align: center;
+
+  border: 2px solid black;
+
+  margin: 15px;
+
+}
